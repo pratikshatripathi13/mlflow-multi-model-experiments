@@ -1,39 +1,17 @@
-# MLflow logs and environment
-mlruns/
-mlflow_env/
-
-# Python caches
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-
-# Virtual environments
-.venv/
+db.sqlite3
 venv/
-.env
-
-# Jupyter notebooks
-.ipynb_checkpoints/
-
-# Build and distribution
-build/
-dist/
-*.egg-info/
-
-# Editor / IDE files
-.idea/
+envir/
 .vscode/
-*.sublime-project
-*.sublime-workspace
+mlruns/
+mlflow_env/
+# Environment
 
-# OS files
-.DS_Store
-Thumbs.db
 
-# Pytest / coverage
-.coverage
-.pytest_cache/
+# MLflow Logs
+mlruns/
 
-# Logs
-*.log
+# Python Cache
+__pycache__/
+*.pyc
